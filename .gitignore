@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Output
+Output/
+output/
+Figs/
+figs/
+
+# Figures
+*.png
+*.jpg
+*.pdf
+
+# Log
+*.log
+
+# NetCDF
+*.nc
+
+# GRIB
+*.grib
+*.grb
+
+# Temporary
+*.tmp
